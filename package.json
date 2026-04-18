@@ -1,0 +1,33 @@
+{
+  "name": "@phoenixaihub/diffsense",
+  "version": "1.0.0",
+  "description": "Semantic Diff & Program Analysis — GumTree-style AST diffing to separate structural from cosmetic PR changes with data flow analysis",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "diffsense": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/tests/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["ast", "diff", "semantic-diff", "tree-sitter", "gumtree", "code-review", "pr-review", "static-analysis", "data-flow"],
+  "author": "Phoenix AI Hub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/diffsense.git"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "dependencies": {
+    "tree-sitter": "^0.22.4",
+    "tree-sitter-javascript": "^0.23.1",
+    "tree-sitter-typescript": "^0.23.2",
+    "tree-sitter-python": "^0.23.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
